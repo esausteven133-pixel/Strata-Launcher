@@ -8,6 +8,7 @@
   <p><strong>Una pantalla de inicio minimalista para Android.</strong></p>
   <p>
     <a href="https://github.com/esausteven133-pixel/Strata-Launcher/releases/latest">Descargar APK</a> ·
+    <a href="CHANGELOG.md">Historial de cambios</a> ·
     <a href="#capturas">Capturas</a> ·
     <a href="#compilar">Compilar</a> ·
     <a href="https://github.com/esausteven133-pixel/Strata-Launcher/issues/new?template=propuesta.yml">Enviar propuesta</a>
