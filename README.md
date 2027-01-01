@@ -1,51 +1,93 @@
-# Strata Launcher
+<div align="center">
+  <img src="docs/branding/banner.svg" alt="Strata Launcher" width="100%" />
+  <p>
+    <a href="https://github.com/esausteven133-pixel/Strata-Launcher/releases"><img alt="Versiones" src="https://img.shields.io/github/v/release/esausteven133-pixel/Strata-Launcher?label=versi%C3%B3n&color=555b61" /></a>
+    <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-555b61" /></a>
+    <img alt="Android" src="https://img.shields.io/badge/plataforma-Android-555b61" />
+  </p>
+  <p><strong>Una pantalla de inicio minimalista para Android.</strong></p>
+  <p>
+    <a href="https://github.com/esausteven133-pixel/Strata-Launcher/releases/latest">Descargar APK</a> ·
+    <a href="#capturas">Capturas</a> ·
+    <a href="#compilar">Compilar</a> ·
+    <a href="https://github.com/esausteven133-pixel/Strata-Launcher/issues/new?template=propuesta.yml">Enviar propuesta</a>
+  </p>
+</div>
 
-Un launcher minimalista para Android con fondo personalizable, widgets de bienvenida, música y reloj.
+## Acerca de Strata
 
-[Descargar APK](https://github.com/esausteven133-pixel/Strata-Launcher/releases/tag/v23) · [Enviar una propuesta](https://github.com/esausteven133-pixel/Strata-Launcher/issues/new?template=propuesta.yml)
+Strata Launcher organiza tus aplicaciones en una interfaz sobria, con iconografía en escala de grises y una pantalla de inicio personalizable. Incluye vistas de aplicaciones por categoría y elementos de bienvenida, reloj y música.
 
-## Vista previa
+## Capturas
 
-![Inicio](docs/screenshots/home.png)
+### Pantalla de inicio
 
-![Música](docs/screenshots/music.png)
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="160" alt="Inicio" /><br />Inicio</td>
+    <td align="center"><img src="docs/screenshots/clock.png" width="160" alt="Reloj" /><br />Reloj</td>
+    <td align="center"><img src="docs/screenshots/music.png" width="160" alt="Música" /><br />Música</td>
+  </tr>
+</table>
 
-![Reloj](docs/screenshots/clock.png)
+### Aplicaciones y categorías
 
-![Contactos](docs/screenshots/contacts.png)
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/contacts.png" width="150" alt="Contactos" /><br />Contactos</td>
+    <td align="center"><img src="docs/screenshots/social.png" width="150" alt="Social" /><br />Social</td>
+    <td align="center"><img src="docs/screenshots/games.png" width="150" alt="Juegos" /><br />Juegos</td>
+    <td align="center"><img src="docs/screenshots/gallery.png" width="150" alt="Galería" /><br />Galería</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/apps.png" width="150" alt="Apps" /><br />Apps</td>
+    <td align="center"><img src="docs/screenshots/tools.png" width="150" alt="Herramientas" /><br />Herramientas</td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="150" alt="Ajustes" /><br />Ajustes</td>
+    <td></td>
+  </tr>
+</table>
 
-![Juegos](docs/screenshots/games.png)
+## Instalar en Android
 
-
-
-![Galería](docs/screenshots/gallery.png)
-
-![Apps](docs/screenshots/apps.png)
-
-![Herramientas](docs/screenshots/tools.png)
-
-![Ajustes](docs/screenshots/settings.png)
-
-![Social](docs/screenshots/social.png)
+1. Abre la [página de versiones](https://github.com/esausteven133-pixel/Strata-Launcher/releases/latest).
+2. Descarga el archivo APK desde la sección de recursos de la versión.
+3. Abre el archivo en tu dispositivo y sigue las indicaciones de Android. Si se solicita, autoriza la instalación desde la aplicación que abriste para descargarlo.
+4. Selecciona Strata Launcher como aplicación de inicio en los ajustes de Android.
 
 ## Compilar
 
-Instala JDK 17, Android SDK 35 y Gradle 8.9. Desde la raíz ejecuta `gradle :app:assembleDebug`. El APK de depuración se genera en `app/build/outputs/apk/debug/`.
+Requisitos del proyecto reconstruido
+
+- JDK 17
+- Android SDK 35
+- Gradle 8.9
+
+Desde la raíz del repositorio ejecuta
+
+~~~sh
+gradle :app:assembleDebug
+~~~
+
+El APK de depuración aparece en `app/build/outputs/apk/debug/`.
 
 ## Estructura
 
-- `app/` contiene el código Java, manifiesto y recursos editables.
-- `apk-contents/` conserva los archivos extraídos del APK original v23 como referencia.
-- `release/` contiene el APK distribuido.
-- `docs/screenshots/` contiene las capturas.
+| Carpeta | Contenido |
+| --- | --- |
+| `app/` | Código Java, manifiesto y recursos editables |
+| `apk-contents/` | Archivos extraídos del APK original v23 como referencia |
+| `docs/` | Capturas y elementos de presentación |
+| `release/` | APK distribuido |
 
-El código fuente se reconstruyó a partir del proyecto de trabajo y se ajustó a la base v23. El APK original extraído conserva sus metadatos originales. La nueva distribución usa el identificador `com.stratalauncher` y el certificado Strata Launcher.
+El código fuente se reconstruyó a partir del proyecto de trabajo y se ajustó a la base v23. Los archivos extraídos conservan sus metadatos originales. La distribución Strata utiliza el identificador `com.stratalauncher`.
 
-## Participar
+## Comunidad
 
-Abre una [propuesta](https://github.com/esausteven133-pixel/Strata-Launcher/issues/new?template=propuesta.yml) para sugerir funciones o mejoras. También puedes enviar cambios mediante pull requests.
+- [Proponer una función o mejora](https://github.com/esausteven133-pixel/Strata-Launcher/issues/new?template=propuesta.yml)
+- [Consultar incidencias](https://github.com/esausteven133-pixel/Strata-Launcher/issues)
+- [Guía de contribución](CONTRIBUTING.md)
+- [Código de conducta](CODE_OF_CONDUCT.md)
 
 ## Licencia
 
-El código fuente se distribuye bajo MIT. Los recursos gráficos de terceros conservan sus respectivas licencias. El fondo procede de Pexels, imagen de c1superstar. Consulta su licencia en https://www.pexels.com/license/.
-
+El código fuente se distribuye bajo la [licencia MIT](LICENSE). Los recursos gráficos de terceros conservan sus respectivas licencias. El fondo procede de Pexels, imagen de c1superstar. Consulta la [licencia de Pexels](https://www.pexels.com/license/).
