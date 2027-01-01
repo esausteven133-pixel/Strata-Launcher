@@ -79,7 +79,7 @@ El APK de depuración aparece en `app/build/outputs/apk/debug/`.
 | `docs/` | Capturas y elementos de presentación |
 | `release/` | APK distribuido |
 
-El código fuente se reconstruyó a partir del proyecto de trabajo y se ajustó a la base v23. Los archivos extraídos conservan sus metadatos originales. La distribución Strata utiliza el identificador `com.stratalauncher`.
+El código fuente se reconstruyó a partir del proyecto de trabajo y se ajustó a la base v23. Los archivos extraídos conservan sus metadatos originales.
 
 ## Comunidad
 
