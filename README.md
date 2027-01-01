@@ -16,6 +16,18 @@ Un launcher minimalista para Android con fondo personalizable, widgets de bienve
 
 ![Juegos](docs/screenshots/games.png)
 
+
+
+![Galería](docs/screenshots/gallery.png)
+
+![Apps](docs/screenshots/apps.png)
+
+![Herramientas](docs/screenshots/tools.png)
+
+![Ajustes](docs/screenshots/settings.png)
+
+![Social](docs/screenshots/social.png)
+
 ## Compilar
 
 Instala JDK 17, Android SDK 35 y Gradle 8.9. Desde la raíz ejecuta `gradle :app:assembleDebug`. El APK de depuración se genera en `app/build/outputs/apk/debug/`.
