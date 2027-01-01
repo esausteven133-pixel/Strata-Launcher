@@ -6,8 +6,15 @@ Un launcher minimalista para Android con fondo personalizable, widgets de bienve
 
 ## Vista previa
 
-![Inicio](docs/screenshots/home.jpg)
-![Reloj](docs/screenshots/clock.jpg)
+![Inicio](docs/screenshots/home.png)
+
+![Música](docs/screenshots/music.png)
+
+![Reloj](docs/screenshots/clock.png)
+
+![Contactos](docs/screenshots/contacts.png)
+
+![Juegos](docs/screenshots/games.png)
 
 ## Compilar
 
