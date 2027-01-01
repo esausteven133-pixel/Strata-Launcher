@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: W39SgN6Gummk0iGS3T4ISFg6/d4tRmNhvueQdZQx8Qw=
+
+Name: classes.dex
+SHA-256-Digest: paECxvmPt/cnO5NKc9Kq/OaaQ9TtpsiIFN6OrTNvRFI=
+
+Name: res/drawable-nodpi-v4/strata_mountain.jpg
+SHA-256-Digest: UDr0mKsD5Ml05huiNesPIJsdAc4j/pfNCVvGP66R+MQ=
+
+Name: res/drawable/logo.xml
+SHA-256-Digest: 2CML8MrlvfDGYg1RgTssI68IZo737zIXKEIm8Y/cNN0=
+
+Name: resources.arsc
+SHA-256-Digest: N25spB/mi3aW+2SNTktngcqUah//TbIaQFZ+09PwpNo=
+

@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.stratalauncher'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.stratalauncher'
+        minSdk 26
+        targetSdk 32
+        versionCode 23
+        versionName '23.0'
+    }
+}

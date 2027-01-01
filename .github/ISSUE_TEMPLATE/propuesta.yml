@@ -1,0 +1,17 @@
+name: Propuesta de mejora
+description: Comparte una idea para Strata Launcher
+title: "[Propuesta] "
+labels: []
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tu propuesta
+      description: Describe la función y cómo te gustaría usarla.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto adicional
+      description: Agrega ejemplos o capturas si ayudan.

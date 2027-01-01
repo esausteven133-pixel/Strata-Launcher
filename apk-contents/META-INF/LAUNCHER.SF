@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: OHbaUB/Hx0qI2nLZGiHXhb/Sivt9AG7MCyr6MR2fWv4=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: yZcEkV1vMwe5CcUCjg9/7dnqNK+qGd1B0S8XM0dUEFw=
+
+Name: classes.dex
+SHA-256-Digest: l9w3bt+RW2Af3QGx7eZ+B2arYGz70/SvYm9LAudbge4=
+
+Name: res/drawable-nodpi-v4/strata_mountain.jpg
+SHA-256-Digest: 0CZdMGz9yIuK+FSxE9pvTqZ0+03vk+vNnHY3o4HAgxI=
+
+Name: res/drawable/logo.xml
+SHA-256-Digest: 49XSS4jzYuIMxrglfPfsl09JpCTTCPgcYR7pSRPTtMI=
+
+Name: resources.arsc
+SHA-256-Digest: dU0/WdrYJpcgrUH9TZnMdDejdetjNG22V0g2VMKE0ss=
+
