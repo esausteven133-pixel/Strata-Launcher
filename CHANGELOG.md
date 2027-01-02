@@ -28,4 +28,6 @@ Evolución de Smooth Mountain a Strata Launcher, según las notas de desarrollo 
 | [v22](https://github.com/esausteven133-pixel/Strata-Launcher/releases/tag/v22) | Modo oscuro de Ajustes con preferencia guardada. |
 | [v23](https://github.com/esausteven133-pixel/Strata-Launcher/releases/tag/v23) | Nueva foto al restaurar montaña, conservación del fondo personalizado y acceso a Ajustes con pulsación de 3 segundos. |
 
+| [v24](https://github.com/esausteven133-pixel/Strata-Launcher/releases/tag/v24) | Corrección del ciclo de widgets. Al tocar el reloj se vuelve a WELCOME sin abrir accidentalmente la app externa. El acceso al reloj queda en AM/PM. |
+
 Las notas reflejan las funciones descritas durante el desarrollo. Algunas dependían de la compatibilidad de Android o quedaron pendientes de prueba en el dispositivo.
