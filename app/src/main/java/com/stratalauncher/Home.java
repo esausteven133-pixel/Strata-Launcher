@@ -436,7 +436,7 @@ public class Home extends Activity {
 
         try{startActivity(new Intent(android.provider.AlarmClock.ACTION_SHOW_ALARMS));}
 
-        catch(ActivityNotFoundException e){toast("No se encontro la app de reloj");}
+        catch(RuntimeException e){toast("No se encontro la app de reloj");}
 
     }
 
@@ -1298,7 +1298,15 @@ public class Home extends Activity {
 
                 }else{
 
-                    if(y<205){if(top==2)openClock();else if(top==1&&x<280)openMusic();else {top=(top+1)%3;}}
+                    if(y<205){
+                        // Widget taps cycle through all three pages. The small
+                        // clock period and the music play button remain explicit shortcuts.
+                        if(top==2&&x>=145&&x<=215&&y>=173&&
+                            downX>=145&&downX<=215&&downY>=173)openClock();
+                        else if(top==1&&x>=25&&x<=75&&y>=65&&y<=115&&
+                            downX>=25&&downX<=75&&downY>=65&&downY<=115)openMusic();
+                        else top=WidgetNavigation.next(top);
+                    }
 
                     else if(y>=637&&y<=665){toggleDock();}
 
